@@ -1,0 +1,9 @@
+{
+ "model": "Qwen/Qwen3-4B-Instruct-2507",
+ "commit": "cdbee75f17c01a7cc42f958dc650907174af0554",
+ "device": "mps",
+ "pooling": "mean of last hidden states",
+ "texts": 833,
+ "dim": 2560,
+ "seconds": 159
+}

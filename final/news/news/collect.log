@@ -1,0 +1,406 @@
+[00:15:44] start: 55 assets, timelines 2020-07-01..2021-08-30, headline cutoffs 
+[00:15:56]   wait 20 s (attempt 2)
+[00:16:29]   wait 40 s (attempt 3)
+[00:17:22]   wait 80 s (attempt 4)
+[00:18:55]   wait 160 s (attempt 5)
+[00:21:47]   wait 300 s (attempt 6)
+[00:27:00]   wait 300 s (attempt 7)
+[00:32:34]   wait 20 s (attempt 2)
+[00:33:08]   wait 40 s (attempt 3)
+[00:34:01]   wait 80 s (attempt 4)
+[00:35:33]   wait 160 s (attempt 5)
+[00:38:26]   wait 300 s (attempt 6)
+[00:43:58]   wait 20 s (attempt 2)
+[00:44:30]   wait 40 s (attempt 3)
+[00:45:26]   wait 80 s (attempt 4)
+[00:46:57]   wait 160 s (attempt 5)
+[00:49:49]   wait 300 s (attempt 6)
+[00:55:14] probe sourcecountry:greece: articles Mar-Apr 2021 = [0, 155, 11]
+[00:55:14] source filter: sourcecountry:greece
+[00:55:14] 1/55 GRS145003000 GEK TERNA HOLDING, REAL ESTATE, CONSTRUC | "GEK Terna" sourcecountry:greece
+[00:55:28]   wait 20 s (attempt 2)
+[00:56:04]   wait 40 s (attempt 3)
+[00:56:56]   wait 80 s (attempt 4)
+[00:58:27]   wait 160 s (attempt 5)
+[01:01:26]   wait 300 s (attempt 6)
+[01:06:39]   wait 300 s (attempt 7)
+[01:12:16]   wait 20 s (attempt 2)
+[01:12:48]   wait 40 s (attempt 3)
+[01:13:40]   wait 80 s (attempt 4)
+[01:15:13]   wait 160 s (attempt 5)
+[01:18:06]   wait 300 s (attempt 6)
+[01:23:18]   wait 300 s (attempt 7)
+[01:28:45] 2/55 GRS496003005 TERNA ENERGY S.A. (CR) | "Terna Energy" sourcecountry:greece
+[01:29:21]   wait 20 s (attempt 2)
+[01:29:53]   wait 40 s (attempt 3)
+[01:30:52]   wait 80 s (attempt 4)
+[01:32:40] 3/55 BE0974303357 CENERGY HOLDINGS SA | Cenergy sourcecountry:greece
+[01:33:18]   wait 20 s (attempt 2)
+[01:33:51]   wait 40 s (attempt 3)
+[01:34:54] 4/55 GRS087003000 INTRACOM S.A. HOLDINGS (CR) | ("Intracom Holdings" OR Intracom) sourcecountry:greece
+[01:35:05]   wait 20 s (attempt 2)
+[01:35:37]   wait 40 s (attempt 3)
+[01:36:29]   wait 80 s (attempt 4)
+[01:38:04]   wait 160 s (attempt 5)
+[01:40:58]   wait 300 s (attempt 6)
+[01:46:10]   wait 300 s (attempt 7)
+[01:51:21]   FAILED timelinevolraw 2020-07-01..2021-08-30
+[01:51:32]   wait 20 s (attempt 2)
+[01:52:02]   wait 40 s (attempt 3)
+[01:53:07] 5/55 GRS359353000 ATHENS WATER SUPPLY AND SEWERAGE S.A. | (EYDAP OR "Athens Water Supply") sourcecountry:greece
+[01:53:17]   wait 20 s (attempt 2)
+[01:53:47]   wait 40 s (attempt 3)
+[01:54:37]   wait 80 s (attempt 4)
+[01:56:09]   wait 160 s (attempt 5)
+[01:59:00]   wait 300 s (attempt 6)
+[02:04:16]   wait 300 s (attempt 7)
+[02:09:29]   FAILED timelinevolraw 2020-07-01..2021-08-30
+[02:09:40]   wait 20 s (attempt 2)
+[02:10:26] 6/55 GRS314003005 MARFIN INVESTEMENT GROUP S.A. | "Marfin Investment Group" sourcecountry:greece
+[02:10:38]   wait 20 s (attempt 2)
+[02:11:34]   wait 20 s (attempt 2)
+[02:12:07]   wait 40 s (attempt 3)
+[02:12:59]   wait 80 s (attempt 4)
+[02:14:39] 7/55 GRS191213008 ELLAKTOR S.A. (CR) | Ellaktor sourcecountry:greece
+[02:14:50]   wait 20 s (attempt 2)
+[02:15:46]   wait 20 s (attempt 2)
+[02:16:19]   wait 40 s (attempt 3)
+[02:17:13]   wait 80 s (attempt 4)
+[02:18:45]   wait 160 s (attempt 5)
+[02:21:36]   wait 300 s (attempt 6)
+[02:26:49]   wait 300 s (attempt 7)
+[02:32:05]   FAILED timelinetone 2020-07-01..2021-08-30
+[02:32:05] 8/55 GRS260333000 HELLENIC TELECOM ORGANIZATION SA | ("Hellenic Telecommunications" OR Cosmote OR "OTE Group") sourcecountry:greece
+[02:32:17]   wait 20 s (attempt 2)
+[02:32:48]   wait 40 s (attempt 3)
+[02:33:40]   wait 80 s (attempt 4)
+[02:35:11]   wait 160 s (attempt 5)
+[02:38:04]   wait 300 s (attempt 6)
+[02:43:15]   wait 300 s (attempt 7)
+[02:48:50]   wait 20 s (attempt 2)
+[02:49:36] 9/55 GRS419003009 OPAP SA | OPAP sourcecountry:greece
+[02:49:46]   wait 20 s (attempt 2)
+[02:50:19]   wait 40 s (attempt 3)
+[02:51:11]   wait 80 s (attempt 4)
+[02:52:42]   wait 160 s (attempt 5)
+[02:56:01]   wait 20 s (attempt 2)
+[02:56:32]   wait 40 s (attempt 3)
+[02:57:33] 10/55 GRS426003000 MOTOR OIL REFINERIES SA | ("Motor Oil Hellas" OR "Motor Oil") sourcecountry:greece
+[02:57:41]   wait 20 s (attempt 2)
+[02:58:11]   wait 40 s (attempt 3)
+[02:59:02]   wait 80 s (attempt 4)
+[03:00:37]   wait 160 s (attempt 5)
+[03:04:02]   wait 20 s (attempt 2)
+[03:04:35]   wait 40 s (attempt 3)
+[03:05:31]   wait 80 s (attempt 4)
+[03:07:04]   wait 160 s (attempt 5)
+[03:09:57]   wait 300 s (attempt 6)
+[03:15:09]   wait 300 s (attempt 7)
+[03:20:23]   FAILED timelinetone 2020-07-01..2021-08-30
+[03:20:23] 11/55 GRS518003009 HOLDING COMPANY ADMIE IPTO S.A. | (ADMIE OR "Independent Power Transmission Operator") sourcecountry:greece
+[03:20:38]   wait 20 s (attempt 2)
+[03:21:10]   wait 40 s (attempt 3)
+[03:22:25]   wait 20 s (attempt 2)
+[03:23:20] 12/55 GRS393503008 MYTILINAIOS SA | Mytilineos sourcecountry:greece
+[03:23:31]   wait 20 s (attempt 2)
+[03:24:03]   wait 40 s (attempt 3)
+[03:24:55]   wait 80 s (attempt 4)
+[03:26:27]   wait 160 s (attempt 5)
+[03:29:19]   wait 300 s (attempt 6)
+[03:34:32]   wait 300 s (attempt 7)
+[03:39:44]   FAILED timelinevolraw 2020-07-01..2021-08-30
+[03:39:55]   wait 20 s (attempt 2)
+[03:40:29]   wait 40 s (attempt 3)
+[03:41:22]   wait 80 s (attempt 4)
+[03:42:54]   wait 160 s (attempt 5)
+[03:45:57] 13/55 GRS281003004 ELVAL HALCOR HELLENIC COPPER AND ALUMINI | (ElvalHalcor OR "Elval Halcor") sourcecountry:greece
+[03:46:09]   wait 20 s (attempt 2)
+[03:46:40]   wait 40 s (attempt 3)
+[03:47:32]   wait 80 s (attempt 4)
+[03:49:25]   wait 20 s (attempt 2)
+[03:49:57]   wait 40 s (attempt 3)
+[03:50:58] 14/55 GRS434003000 PPC SA | "Public Power Corporation" sourcecountry:greece
+[03:51:47] 15/55 GRS298343005 HELLENiQ ENERGY HOLDINGS S.A. | ("Hellenic Petroleum" OR "Helleniq Energy") sourcecountry:greece
+[03:51:58]   wait 20 s (attempt 2)
+[03:52:29]   wait 40 s (attempt 3)
+[03:53:19]   wait 80 s (attempt 4)
+[03:54:50]   wait 160 s (attempt 5)
+[03:57:39]   wait 300 s (attempt 6)
+[08:19:48]   wait 300 s (attempt 7)
+[10:38:09]   network error: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>
+[10:38:09]   FAILED timelinevolraw 2020-07-01..2021-08-30
+[10:44:08]   wait 20 s (attempt 2)
+[10:44:40]   wait 40 s (attempt 3)
+[12:01:34]   network error: TimeoutError: The read operation timed out
+[12:01:34]   wait 80 s (attempt 4)
+[12:03:08]   wait 160 s (attempt 5)
+[12:06:00]   wait 300 s (attempt 6)
+[12:11:15]   wait 300 s (attempt 7)
+[12:16:28]   FAILED timelinetone 2020-07-01..2021-08-30
+[12:16:28] 16/55 GRS323003012 EUROBANK ERGASIAS SERVICES AND HOLDINGS  | Eurobank sourcecountry:greece
+[12:17:03]   wait 20 s (attempt 2)
+[12:17:36]   wait 40 s (attempt 3)
+[12:18:33]   wait 80 s (attempt 4)
+[12:20:20] 17/55 GRS239003007 THRACE PLASTICS S.A.(CR) | "Thrace Plastics" sourcecountry:greece
+[12:20:58]   wait 20 s (attempt 2)
+[12:21:40] 18/55 GRS395363005 HELLENIC EXCHANGES-ATHENS STOCK EXCHANGE | ("Hellenic Exchanges" OR "ATHEX Group") sourcecountry:greece
+[12:21:53]   wait 20 s (attempt 2)
+[12:22:26]   wait 40 s (attempt 3)
+[12:23:18]   wait 80 s (attempt 4)
+[12:25:21] 19/55 GRS213213002 AVAX S.A. (CR) | Avax sourcecountry:greece
+[12:25:34]   wait 20 s (attempt 2)
+[12:26:07]   wait 40 s (attempt 3)
+[12:27:36]   wait 20 s (attempt 2)
+[12:28:08]   wait 40 s (attempt 3)
+[12:29:00]   wait 80 s (attempt 4)
+[12:30:34]   wait 160 s (attempt 5)
+[12:33:36] 20/55 GRS014003032 PIRAEUS FINANCIAL HOLDINGS S.A. | ("Piraeus Bank" OR "Piraeus Financial Holdings") sourcecountry:greece
+[12:33:49]   wait 20 s (attempt 2)
+[12:34:59] 21/55 GRS495003006 AEGEAN AIRLINES | "Aegean Airlines" sourcecountry:greece
+[12:35:11]   wait 20 s (attempt 2)
+[12:35:45]   wait 40 s (attempt 3)
+[12:36:36]   wait 80 s (attempt 4)
+[12:38:08]   wait 160 s (attempt 5)
+[12:41:01]   wait 300 s (attempt 6)
+[12:46:38]   wait 20 s (attempt 2)
+[12:47:23] 22/55 GRS346003007 FRIGOGLASS S.A.(CR) | Frigoglass sourcecountry:greece
+[12:48:18] 23/55 GRS372003004 IKTINOS HELLAS S.A (CR) | ("Iktinos Hellas" OR Iktinos) sourcecountry:greece
+[12:48:51]   wait 20 s (attempt 2)
+[12:49:24]   wait 40 s (attempt 3)
+[12:50:17]   wait 80 s (attempt 4)
+[12:52:00] 24/55 GRS015003007 ALPHA SERVICES AND HOLDINGS S.A. | ("Alpha Bank" OR "Alpha Services and Holdings") sourcecountry:greece
+[12:52:32]   wait 20 s (attempt 2)
+[12:53:03]   wait 40 s (attempt 3)
+[12:53:53]   wait 80 s (attempt 4)
+[12:55:25]   wait 160 s (attempt 5)
+[12:58:18]   wait 300 s (attempt 6)
+[13:03:43] 25/55 GRS245213004 LAMDA DEVELOPMENT S.A. (CR) | "Lamda Development" sourcecountry:greece
+[13:03:56]   wait 20 s (attempt 2)
+[13:05:34]   wait 20 s (attempt 2)
+[13:06:05]   wait 40 s (attempt 3)
+[13:07:02]   wait 80 s (attempt 4)
+[13:08:33]   wait 160 s (attempt 5)
+[13:11:37] 26/55 GRS003003035 NATIONAL BANK OF GREECE | "National Bank of Greece" sourcecountry:greece
+[13:11:50]   wait 20 s (attempt 2)
+[13:12:23]   wait 40 s (attempt 3)
+[13:13:16]   wait 80 s (attempt 4)
+[13:14:46]   wait 160 s (attempt 5)
+[13:17:38]   wait 300 s (attempt 6)
+[13:22:49]   wait 300 s (attempt 7)
+[13:28:00]   FAILED timelinevolraw 2020-07-01..2021-08-30
+[13:28:12]   wait 20 s (attempt 2)
+[13:28:43]   wait 40 s (attempt 3)
+[13:29:33]   wait 80 s (attempt 4)
+[13:31:07]   wait 160 s (attempt 5)
+[13:34:01]   wait 300 s (attempt 6)
+[13:39:12]   wait 300 s (attempt 7)
+[13:44:24]   FAILED timelinetone 2020-07-01..2021-08-30
+[13:44:24] 27/55 GRS004013009 BANK OF GREECE (CR) | "Bank of Greece" sourcecountry:greece
+[13:44:36]   wait 20 s (attempt 2)
+[13:45:07]   wait 40 s (attempt 3)
+[13:45:59]   wait 80 s (attempt 4)
+[13:48:09]   wait 20 s (attempt 2)
+[13:48:40]   wait 40 s (attempt 3)
+[13:49:47] 28/55 GRS001003037 ATTICA BANK S.A | "Attica Bank" sourcecountry:greece
+[13:50:32]   wait 20 s (attempt 2)
+[13:51:09]   wait 40 s (attempt 3)
+[13:52:03]   wait 80 s (attempt 4)
+[13:53:33]   wait 160 s (attempt 5)
+[13:56:25]   wait 300 s (attempt 6)
+[14:01:46]   wait 300 s (attempt 7)
+[14:07:03]   FAILED timelinetone 2020-07-01..2021-08-30
+[14:07:03] 29/55 GRS096003009 FOURLIS  S.A.(CR) | Fourlis sourcecountry:greece
+[14:07:15]   wait 20 s (attempt 2)
+[14:07:47]   wait 40 s (attempt 3)
+[14:09:20] 30/55 GRS282183003 JUMBO S.A. (CR) | Jumbo sourcecountry:greece
+[14:10:01]   wait 20 s (attempt 2)
+[14:10:37]   wait 40 s (attempt 3)
+[14:11:28]   wait 80 s (attempt 4)
+[14:13:10] 31/55 CY0109232112 CAIRO MEZZ PLC | "Cairo Mezz" sourcecountry:greece
+[14:13:23]   wait 20 s (attempt 2)
+[14:13:55]   wait 40 s (attempt 3)
+[14:15:07]   wait 20 s (attempt 2)
+[14:15:50] 32/55 GRS368313003 BYTE COMPUTER S.A. (CR) | "Byte Computer" sourcecountry:greece
+[14:16:34]   wait 20 s (attempt 2)
+[14:17:07]   wait 40 s (attempt 3)
+[14:17:58]   wait 80 s (attempt 4)
+[14:19:29]   wait 160 s (attempt 5)
+[14:22:34] 33/55 GRS472003011 PROFILE SYSTEMS AND SOFTWARE S.A. (CR) | ("Profile Systems" OR "Profile Software") sourcecountry:greece
+[14:22:46]   wait 20 s (attempt 2)
+[14:23:18]   wait 40 s (attempt 3)
+[14:24:39]   wait 20 s (attempt 2)
+[14:25:11]   wait 40 s (attempt 3)
+[14:26:04]   wait 80 s (attempt 4)
+[14:27:35]   wait 160 s (attempt 5)
+[14:30:33]   wait 300 s (attempt 6)
+[14:35:58] 34/55 GRS505003004 PERFORMANCE TECHN/GIES Α.Ε.-ΚΟ | "Performance Technologies" sourcecountry:greece
+[14:36:12]   wait 20 s (attempt 2)
+[14:36:44]   wait 40 s (attempt 3)
+[14:37:58]   wait 20 s (attempt 2)
+[14:38:30]   wait 40 s (attempt 3)
+[14:39:33] 35/55 GRS289103004 ALUMIL ALUMINIUM INDUSTRY S.A. (CR) | Alumil sourcecountry:greece
+[14:39:45]   wait 20 s (attempt 2)
+[14:40:20]   wait 40 s (attempt 3)
+[14:41:33]   wait 20 s (attempt 2)
+[14:42:06]   wait 40 s (attempt 3)
+[14:42:59]   wait 80 s (attempt 4)
+[14:44:41] 36/55 GRS475003018 ILYDA S.A. (CR) | Ilyda sourcecountry:greece
+[14:44:51]   wait 20 s (attempt 2)
+[14:45:25]   wait 40 s (attempt 3)
+[14:46:43]   wait 20 s (attempt 2)
+[14:47:15]   wait 40 s (attempt 3)
+[14:48:08]   wait 80 s (attempt 4)
+[14:49:41]   wait 160 s (attempt 5)
+[14:52:47] 37/55 GRS461003006 Logismos INFORMATION SYSTEMS S.A. (CR) | Logismos sourcecountry:greece
+[14:52:59]   wait 20 s (attempt 2)
+[14:53:31]   wait 40 s (attempt 3)
+[14:54:21]   wait 80 s (attempt 4)
+[14:55:53]   wait 160 s (attempt 5)
+[14:58:43]   wait 300 s (attempt 6)
+[15:03:56]   wait 300 s (attempt 7)
+[15:09:09]   FAILED timelinevolraw 2020-07-01..2021-08-30
+[15:09:32] 38/55 GRS144003001 ATTICA HOLDINGS S.A. (CR) | ("Attica Group" OR "Attica Holdings") sourcecountry:greece
+[15:09:45]   wait 20 s (attempt 2)
+[15:10:20]   wait 40 s (attempt 3)
+[15:11:13]   wait 80 s (attempt 4)
+[15:13:09]   wait 20 s (attempt 2)
+[15:13:41]   wait 40 s (attempt 3)
+[15:14:34]   wait 80 s (attempt 4)
+[15:16:10]   wait 160 s (attempt 5)
+[15:19:03]   wait 300 s (attempt 6)
+[15:24:15]   wait 300 s (attempt 7)
+[15:29:38] 39/55 GRS204003008 GR. SARANTIS  S.A.(CR) | Sarantis sourcecountry:greece
+[15:29:49]   wait 20 s (attempt 2)
+[15:31:14]   wait 40 s (attempt 3)
+[15:32:13]   wait 80 s (attempt 4)
+[15:33:46]   wait 160 s (attempt 5)
+[15:36:40]   wait 300 s (attempt 6)
+[15:42:20]   wait 20 s (attempt 2)
+[15:42:53]   wait 40 s (attempt 3)
+[15:43:46]   wait 80 s (attempt 4)
+[15:45:22]   wait 160 s (attempt 5)
+[15:48:14]   wait 300 s (attempt 6)
+[15:53:26]   wait 300 s (attempt 7)
+[15:58:37]   FAILED timelinetone 2020-07-01..2021-08-30
+[15:58:37] 40/55 GRS477003008 ELINOIL HELLENIC PETROLEUM COMPANY S.A.  | Elinoil sourcecountry:greece
+[15:58:48]   wait 20 s (attempt 2)
+[15:59:20]   wait 40 s (attempt 3)
+[16:00:13]   wait 80 s (attempt 4)
+[16:02:33]   wait 20 s (attempt 2)
+[16:03:10]   wait 40 s (attempt 3)
+[16:04:05]   wait 80 s (attempt 4)
+[16:05:38]   wait 160 s (attempt 5)
+[16:08:31]   wait 300 s (attempt 6)
+[16:13:42]   wait 300 s (attempt 7)
+[16:18:54]   FAILED timelinetone 2020-07-01..2021-08-30
+[16:18:54] 41/55 GRS106003007 REDS S.A. (CR) | "Reds Real Estate" sourcecountry:greece
+[16:19:06]   wait 20 s (attempt 2)
+[16:19:38]   wait 40 s (attempt 3)
+[16:20:33]   wait 80 s (attempt 4)
+[16:22:36] 42/55 GRS439003005 EUROCONSULTANTS S.A. (CR) | Euroconsultants sourcecountry:greece
+[16:22:48]   wait 20 s (attempt 2)
+[16:23:19]   wait 40 s (attempt 3)
+[16:24:10]   wait 80 s (attempt 4)
+[16:25:41]   wait 160 s (attempt 5)
+[16:28:58]   wait 20 s (attempt 2)
+[16:29:31]   wait 40 s (attempt 3)
+[16:30:31]   wait 80 s (attempt 4)
+[16:32:06]   wait 160 s (attempt 5)
+[16:34:59]   wait 300 s (attempt 6)
+[16:40:28] 43/55 GRS498003003 EPSILON NET S.A. (CR) | "Epsilon Net" sourcecountry:greece
+[16:41:29] 44/55 GRS510003015 FOODLINK S.A. (SR) | Foodlink sourcecountry:greece
+[16:41:41]   wait 20 s (attempt 2)
+[16:42:12]   wait 40 s (attempt 3)
+[16:43:05]   wait 80 s (attempt 4)
+[16:44:38]   wait 160 s (attempt 5)
+[16:47:30]   wait 300 s (attempt 6)
+[16:52:43]   wait 300 s (attempt 7)
+[16:58:29]   wait 20 s (attempt 2)
+[16:59:00]   wait 40 s (attempt 3)
+[16:59:49]   wait 80 s (attempt 4)
+[17:01:25]   wait 160 s (attempt 5)
+[17:04:23]   wait 300 s (attempt 6)
+[17:09:36]   wait 300 s (attempt 7)
+[17:14:59] 45/55 GRS147233001 ATHENS MEDICAL C.S.A. (CR) | ("Athens Medical Center" OR "Iatriko Athinon") sourcecountry:greece
+[17:15:11]   wait 20 s (attempt 2)
+[17:15:45]   wait 40 s (attempt 3)
+[17:16:36]   wait 80 s (attempt 4)
+[17:18:11]   wait 160 s (attempt 5)
+[17:21:04]   wait 300 s (attempt 6)
+[17:26:17]   wait 300 s (attempt 7)
+[18:10:40]   network error: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[18:10:40]   FAILED timelinevolraw 2020-07-01..2021-08-30
+[18:11:10]   network error: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[18:11:10]   wait 20 s (attempt 2)
+[18:23:53] 46/55 GRS295003008 KIRIACOULIS SHIPPING S.A. (CR) | Kiriacoulis sourcecountry:greece
+[18:24:05]   wait 20 s (attempt 2)
+[18:25:53] 47/55 GRS332073006 FIERATEX S.A. (CR) | Fieratex sourcecountry:greece
+[18:26:05]   wait 20 s (attempt 2)
+[18:26:37]   wait 40 s (attempt 3)
+[18:27:26]   network error: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>
+[18:27:26]   wait 80 s (attempt 4)
+[18:28:58]   wait 160 s (attempt 5)
+[18:31:55]   wait 300 s (attempt 6)
+[18:37:09]   wait 300 s (attempt 7)
+[18:42:45]   wait 20 s (attempt 2)
+[18:43:17]   wait 40 s (attempt 3)
+[18:44:09]   wait 80 s (attempt 4)
+[18:45:43]   wait 160 s (attempt 5)
+[18:48:36]   wait 300 s (attempt 6)
+[18:53:47]   wait 300 s (attempt 7)
+[18:59:21] 48/55 GRS384003000 KORDELLOS CH. BROS S.A.(CR) | Kordellos sourcecountry:greece
+[18:59:53]   wait 20 s (attempt 2)
+[19:01:01] 49/55 GRS345503007 PETROS PETROPOULOS (CR) | "Petros Petropoulos" sourcecountry:greece
+[19:01:29]   wait 20 s (attempt 2)
+[19:02:10]   wait 40 s (attempt 3)
+[19:03:08]   wait 80 s (attempt 4)
+[19:05:06]   wait 20 s (attempt 2)
+[19:06:56]   network error: URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>
+[19:06:56]   wait 40 s (attempt 3)
+[19:07:49]   wait 80 s (attempt 4)
+[19:09:22]   wait 160 s (attempt 5)
+[19:12:15]   wait 300 s (attempt 6)
+[19:17:41] 50/55 GRS277023008 EUROPEAN RELIANCE GEN. INSUR. S.A. (CR) | "European Reliance" sourcecountry:greece
+[19:18:36] 51/55 GRS517003000 BRIQ PROPERTIES REIC (CR) | "BriQ Properties" sourcecountry:greece
+[19:18:48]   wait 20 s (attempt 2)
+[19:19:21]   wait 40 s (attempt 3)
+[19:20:41]   wait 20 s (attempt 2)
+[19:21:18]   wait 40 s (attempt 3)
+[19:22:14]   wait 80 s (attempt 4)
+[19:23:46]   wait 160 s (attempt 5)
+[19:26:37]   wait 300 s (attempt 6)
+[19:31:54]   wait 300 s (attempt 7)
+[19:37:07]   FAILED timelinetone 2020-07-01..2021-08-30
+[19:37:07] 52/55 GRS427003009 TPA S.A. (CR) | "Thessaloniki Port Authority" sourcecountry:greece
+[19:37:19]   wait 20 s (attempt 2)
+[19:37:52]   wait 40 s (attempt 3)
+[19:38:45]   wait 80 s (attempt 4)
+[19:40:46]   wait 20 s (attempt 2)
+[19:41:18]   wait 40 s (attempt 3)
+[19:42:10]   wait 80 s (attempt 4)
+[19:43:42]   wait 160 s (attempt 5)
+[19:46:47] 53/55 GRS473003002 REVOIL S.A. (CR) | Revoil sourcecountry:greece
+[19:47:00]   wait 20 s (attempt 2)
+[19:47:31]   wait 40 s (attempt 3)
+[19:48:24]   wait 80 s (attempt 4)
+[19:50:28]   wait 20 s (attempt 2)
+[19:51:02]   wait 40 s (attempt 3)
+[19:51:54]   wait 80 s (attempt 4)
+[19:53:26]   wait 160 s (attempt 5)
+[19:56:17]   wait 300 s (attempt 6)
+[20:01:46]   wait 300 s (attempt 7)
+[20:07:24] 54/55 100974271034 VIOHALCO SA (el-GR) | Viohalco sourcecountry:greece
+[20:07:57]   wait 20 s (attempt 2)
+[20:08:29]   wait 40 s (attempt 3)
+[20:09:20]   wait 80 s (attempt 4)
+[20:11:19] 55/55 GRS070003009 KEKROPS S.A. (CR) | Kekrops sourcecountry:greece
+[20:11:32]   wait 20 s (attempt 2)
+[20:12:04]   wait 40 s (attempt 3)
+[20:12:56]   wait 80 s (attempt 4)
+[20:14:27]   wait 160 s (attempt 5)
+[20:17:21]   wait 300 s (attempt 6)
+[20:22:32]   wait 300 s (attempt 7)
+[20:27:47]   FAILED timelinevolraw 2020-07-01..2021-08-30
+[20:27:59]   wait 20 s (attempt 2)
+[20:28:31]   wait 40 s (attempt 3)
+[20:29:33] done; failed assets: ['GRS087003000', 'GRS359353000', 'GRS191213008', 'GRS426003000', 'GRS393503008', 'GRS298343005', 'GRS003003035', 'GRS001003037', 'GRS461003006', 'GRS204003008', 'GRS477003008', 'GRS147233001', 'GRS517003000', 'GRS070003009']

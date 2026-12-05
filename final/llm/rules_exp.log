@@ -1,0 +1,28 @@
+=== start 2026-12-04 13:21:13 ===
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:06<00:13,  6.95s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:14<00:07,  7.49s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:14<00:00,  4.15s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:14<00:00,  4.99s/it]
+model Qwen/Qwen3-4B-Instruct-2507 commit cdbee75f17c01a7cc42f958dc650907174af0554 device mps
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+client 1/100  calls this run 4  35 s
+client 5/100  calls this run 20  140 s
+client 10/100  calls this run 40  306 s
+client 15/100  calls this run 60  461 s
+client 20/100  calls this run 80  615 s
+client 25/100  calls this run 100  787 s
+client 30/100  calls this run 120  931 s
+client 35/100  calls this run 140  1094 s
+client 40/100  calls this run 160  1244 s
+client 45/100  calls this run 180  1384 s
+client 50/100  calls this run 200  1556 s
+client 55/100  calls this run 220  1723 s
+client 60/100  calls this run 240  1875 s
+client 65/100  calls this run 260  2031 s
+client 70/100  calls this run 280  2175 s
+client 75/100  calls this run 300  2338 s
+client 80/100  calls this run 320  2517 s
+client 85/100  calls this run 340  2668 s
+client 90/100  calls this run 360  2835 s
+client 95/100  calls this run 380  2989 s
+client 100/100  calls this run 400  3173 s
+STATUS: RULES_EXP_DONE  400 calls  3173 s
+=== finish 2026-12-04 14:14:53 ===
