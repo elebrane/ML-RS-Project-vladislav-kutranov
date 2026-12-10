@@ -1,0 +1,49 @@
+{
+ "teaching_settings_not_official_test": true,
+ "cutoff": "2021-09-01",
+ "end_exclusive": "2021-10-31",
+ "repeat_allowed": true,
+ "candidate_count": 50,
+ "empty_truth_policy": "zero in all-user mean; nonempty mean also reported",
+ "excluded_rows": {
+  "reconstructed_initial_position_rows": 38019
+ },
+ "data_sha256": {
+  "transactions.csv": "358871fa1311a802799df86e56c3d633513566965b01412d058e0f8fbe6cd54b",
+  "asset_information.csv": "33f9897b14087068fba53a0bc9e24a0031b096bd3ad3e977e534153f29b7a590",
+  "customer_information.csv": "c4ad52ebca90e32bf3df5eb64f362b7a3437b77d978b22627cc46927fe7064af",
+  "close_prices.csv": "6ba1fe8390b31dfb3ab4e3e824910f9e8da4684cb6074cdb82eb6422a323656d"
+ },
+ "method": "llmrank",
+ "runtime": {
+  "model": "Qwen/Qwen3-1.7B",
+  "requested_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "resolved_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "torch_version": "2.11.0+cu130",
+  "transformers_version": "4.57.6",
+  "tokenizer_class": "Qwen2TokenizerFast",
+  "do_sample": false,
+  "thinking": false,
+  "context_limit": 8192,
+  "cache_hits": 103,
+  "new_calls": 888,
+  "raw_invalid_count": 278,
+  "parse_repair_count": 0,
+  "shuffle_seed": null,
+  "history_events": 15,
+  "adaptation": "sequential_recency_only",
+  "response_log": "final_responses.jsonl",
+  "history_log": "ranker_responses.jsonl"
+ },
+ "users_count": 1000,
+ "failures_count": 278,
+ "failure_kinds": {
+  "isin_outside_candidate_set": 235,
+  "prompt_exceeds_context": 9
+ },
+ "other": 34,
+ "hardware": "NVIDIA GeForce RTX 3080 Ti",
+ "ranker_seconds": 1620
+}

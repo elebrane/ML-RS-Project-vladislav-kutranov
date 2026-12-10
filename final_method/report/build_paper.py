@@ -24,7 +24,8 @@ sg = lambda x: f'{x:+.4f}'
 
 def diff(key):
     d = Dd[key]
-    return f"{sg(d['diff'])} [{sg(d['ci'][0])}; {sg(d['ci'][1])}], {d['better']} better / {d['worse']} worse, sign-test p = {d['p_sign']:.3f}"
+    pt = 'p < 0.001' if d['p_sign'] < 0.001 else f"p = {d['p_sign']:.3f}"
+    return f"{sg(d['diff'])} [{sg(d['ci'][0])}; {sg(d['ci'][1])}], {d['better']} better / {d['worse']} worse, sign-test {pt}"
 
 
 ss = getSampleStyleSheet()
@@ -67,7 +68,8 @@ P(f"On the 1,000 official AVITO users our submitted method <b>gbm_qwen_asset_enc
   f"({f5(S['latest_buy']['all'])}) by {sg(Dd['final - latest_buy']['diff'])}. The method is a LightGBM lambdarank reranker over "
   "past-only behaviour features plus three similarity features from a Qwen3-4B-Instruct-2507 encoder of asset descriptions "
   "(LLM role: Encoder). Against matched controls the LLM part adds nothing measurable: the same reranker with TF-IDF of the "
-  f"same text scores {f5(S['ctrl_tfidf']['all'])}, without text {f5(S['no_text']['all'])}. Across the team's studies, "
+  f"same text scores {f5(S['ctrl_tfidf']['all'])}, without text {f5(S['no_text']['all'])}; the course LLM Ranker scores "
+  f"{f5(S['llmrank']['all'])}. Across the team's studies, "
   "including a final test of LLM interpretation of client behaviour and of news, no LLM component beat its control. "
   "We report a positive result for the method and a negative one for the LLM component.")
 
@@ -81,7 +83,8 @@ P("<b>Question of the submitted method.</b> For warm clients at the 1 September 
 P("<b>Closest prior work.</b> FAR-Trans [1] shows that repeat purchases dominate; Latest Buy is the strongest classical "
   f"baseline on the AVITO cohort ({f5(S['latest_buy']['all'])}). LLM-Rec [2] enriches item text with an LLM; the course LLM "
   f"Encoder adapts it and on AVITO stays at the level of its no-LLM fill ({f5(S['latest_llm_encoder_fill']['all'])} against "
-  f"{f5(S['latest_original_text_fill']['all'])}). LLMRank [3] ranks fixed candidates zero-shot. We change where the LLM acts: its "
+  f"{f5(S['latest_original_text_fill']['all'])}). LLMRank [3] ranks fixed candidates zero-shot; the course LLM Ranker adapts it and "
+  f"scores {f5(S['llmrank']['all'])}, at the level of its own candidate order ({f5(S['candidate_order_first10']['all'])}). We change where the LLM acts: its "
   "hidden states enter a learned reranker [4] as features rather than producing text or an order, and every LLM part is "
   "compared with a matched control. We do not claim a new architecture.")
 
@@ -117,17 +120,20 @@ for k, n in [('final', '<b>Submitted: reranker + Qwen encoder</b>'), ('ctrl_tfid
              ('latest_llm_encoder_fill', 'Course LLM Encoder (performance target)'), ('latest_buy_or_sell', 'Latest Buy or Sell'),
              ('cbf', 'CBF'), ('popularity', 'Popularity')]:
     rows.append([n, f5(S[k]['all']), f4(S[k]['buyers'])])
-rows.append(['Course LLM Ranker', 'not available at submission (see §4)', '—'])
+rows.append(['Course LLM Ranker (Qwen3-1.7B, 50 CBF candidates; 278 fallbacks served)', f5(S['llmrank']['all']), f4(S['llmrank']['buyers'])])
+rows.append(['Ranker control: original order of the same candidates', f5(S['candidate_order_first10']['all']), f4(S['candidate_order_first10']['buyers'])])
 table(rows, [9.6, 3.6, 3.2], bold_rows=(1,))
 P("Submitted scores were produced by avito_final_evaluate.py (all-user nDCG@10 0.07152711071203341). Course baselines were "
   "rerun with the package commands and reproduce reference_metrics/encoder.json. Paired differences over the 1,000 users "
   "(Poisson bootstrap over buyers, 10,000 draws, seed 0):")
 for k, n in [('final - latest_llm_encoder_fill', 'submitted − course LLM Encoder'), ('final - latest_buy', 'submitted − Latest Buy'),
-             ('final - no_text', 'ablation: submitted − reranker without text'), ('final - ctrl_tfidf', 'control: submitted − reranker with TF-IDF')]:
+             ('final - no_text', 'ablation: submitted − reranker without text'), ('final - ctrl_tfidf', 'control: submitted − reranker with TF-IDF'),
+             ('final - llmrank', 'submitted − course LLM Ranker'), ('llmrank - candidate_order_first10', 'course LLM Ranker − original order of its candidates')]:
     P('• ' + n + ': ' + diff(k), small)
 P("The performance target is met: the submitted method beats the supplied Encoder with an interval above zero. The ablation "
   "shows where the gain comes from: removing the LLM features changes nothing measurable, and TF-IDF of the same text does at "
-  "least as well. The gain over the baselines comes from the learned reranker.")
+  "least as well. The gain over the baselines comes from the learned reranker. The course LLM Ranker stays far below Latest Buy "
+  "and does not differ reliably from the original order of its own candidates.")
 
 P('3.2 Development results (not official for AVITO)', h2)
 P("<b>Development cutoffs.</b> On five cutoffs (1 March – 1 July 2021, 8,352–10,655 warm clients each) the reranker beat Latest "
@@ -163,9 +169,10 @@ P('Limitations', h2)
 for t in [
     "The LLM is not the source of the gain: no reliable improvement or deterioration from the LLM features was detected on the "
     "development cutoffs, the FKN cohort or the AVITO set.",
-    "Course LLM Ranker not compared: the supplied ranker.py with Qwen3-1.7B did not finish on our hardware (Apple M3 Pro, 18 GB: "
-    "the script loads the model in float32 off CUDA, the process went into swap and produced no answer in 77 minutes). A run on a "
-    "CUDA machine is planned; its result will be reported at the defence if available. We do not claim anything about the Ranker.",
+    "Course LLM Ranker: run with the supplied ranker.py (Qwen3-1.7B, revision 70d244cc, bfloat16, greedy, no thinking) on an "
+    "NVIDIA RTX 3080 Ti, 1,620 s for 1,000 users. 278 of 1,000 outputs were invalid (269 named an ISIN outside the candidate "
+    "set, 9 prompts exceeded the 8,192-token context) and were served by the script's fallback, as the instructions require. "
+    "A first attempt on an Apple M3 Pro (18 GB) did not finish: off CUDA the script loads the model in float32 and the process swapped.",
     "Small sample: 149 buyers among 1,000 users; one user moves the mean by up to 0.001. Only 15 buyers were in the 'uncertain' "
     "group of the FKN study.",
     "Environment: the AVITO run used Python 3.13.18, LightGBM 4.7.0, NumPy 2.5.3, pandas 3.0.5 on x86_64 Linux. Re-running the "
@@ -179,9 +186,9 @@ for t in [
 P('5. Reproduction and contributions', h1)
 rows = [['Item', 'Value'],
         ['Prediction file', 'predictions.csv, 10,000 rows, method gbm_qwen_asset_encoder, SHA-256 e184e5d7356e936c5de81284c17213a5d48d34936e4e479db97139a58e95ec2f; evaluator 0.07152711071203341'],
-        ['Code', 'github.com/elebrane/ML-RS-Project-vladislav-kutranov, folder final_method/, commit 3b3ae9b (branch main). The FKN-era copy is in zkranina-sys/sparse-signals-far-trans, final/, commit d4816e7.'],
+        ['Code', 'Team repository github.com/zkranina-sys/sparse-signals-far-trans, folder final/ (branch main; index in FINAL_DEFENCE.md). Mirror: github.com/elebrane/ML-RS-Project-vladislav-kutranov, folder final_method/.'],
         ['Models', 'Qwen/Qwen3-4B-Instruct-2507, revision cdbee75f17c01a7cc42f958dc650907174af0554, fp16, offline only; LightGBM 4.7.0, seed 0, deterministic'],
-        ['Fallback policy and counts', 'None needed: no LLM call at serving time; invalid outputs 0, fallbacks 0'],
+        ['Fallback policy and counts', 'Submitted method: none needed, no LLM call at serving time; invalid outputs 0, fallbacks 0. Course LLM Ranker reference: --on-invalid fallback, 278 invalid outputs and 278 fallbacks of 1,000'],
         ['Time', 'Generation for 1,000 users 6.8 s (4-core cloud VM); training 58 s; asset encoding 159 s once (Apple M3 Pro)']]
 table(rows, [3.6, 12.8])
 P('python3 run_avito.py final      # outputs/avito/predictions.csv; checks hashes of frozen files<br/>'
@@ -191,7 +198,7 @@ P("Retraining from scratch and the encoder run are described in final_method/REA
 G = 'https://github.com/'
 rows = [['Member', 'Contribution', 'Evidence'],
         ['Vladislav Kutranov', 'Submitted method, frozen configuration, FKN and AVITO official runs; final LLM-interpretation and news study with placebo and same-information controls; news-ranker and prompt-rules studies; failure-case checks',
-         f'{G}elebrane/ML-RS-Project-vladislav-kutranov/tree/main/final_method (commit 3b3ae9b); final_config.json, outputs/avito/avito_report.json; team repo commits b19d8b1, 6c6b682'],
+         f'{G}zkranina-sys/sparse-signals-far-trans/tree/main/final (final_config.json, outputs/avito/avito_report.json); mirror {G}elebrane/ML-RS-Project-vladislav-kutranov/tree/main/final_method; earlier team-repo commits b19d8b1, 6c6b682'],
         ['Zlata Kranina', 'Team theme and repository; attribute-inference study: prompts, Colab runs, keyword-rule ablation, prespecified bootstrap, missing-assets check; hand checks of 25 asset descriptions',
          f'{G}zkranina-sys/sparse-signals-far-trans, members/kranina/hw3 (ndcg_table.csv, bootstrap.json, manual_label_25.csv), commit 8c68e0f'],
         ['Maria Kodzaeva', 'Team interim report and its synthesis; common control and baseline accounting; history-weight study with attribute ablation; independent audit of saved metrics',

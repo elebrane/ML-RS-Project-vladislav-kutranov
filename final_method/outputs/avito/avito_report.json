@@ -35,6 +35,14 @@
   "latest_buy_or_sell": {
    "all": 0.06426977017007389,
    "buyers": 0.431340739396469
+  },
+  "llmrank": {
+   "all": 0.03407473475782592,
+   "buyers": 0.22868949501896593
+  },
+  "candidate_order_first10": {
+   "all": 0.03207602198859759,
+   "buyers": 0.21527531535971536
   }
  },
  "diffs": {
@@ -87,6 +95,53 @@
    "better": 2,
    "worse": 2,
    "p_sign": 1.0
+  },
+  "final - llmrank": {
+   "diff": 0.03745237595420748,
+   "ci": [
+    0.028373991444305472,
+    0.047342857793497846
+   ],
+   "better": 89,
+   "worse": 8,
+   "p_sign": 1.999575403524945e-18
+  },
+  "llmrank - candidate_order_first10": {
+   "diff": 0.0019987127692283366,
+   "ci": [
+    -0.0014608042653970173,
+    0.0056216269699471
+   ],
+   "better": 13,
+   "worse": 6,
+   "p_sign": 0.1670684814453125
+  },
+  "llmrank - latest_buy": {
+   "diff": -0.03150550576749344,
+   "ci": [
+    -0.040459864554412694,
+    -0.023277747189274185
+   ],
+   "better": 11,
+   "worse": 85,
+   "p_sign": 2.547339085237751e-15
   }
+ },
+ "ranker_run": {
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "device": "cuda (NVIDIA GeForce RTX 3080 Ti)",
+  "dtype": "bfloat16",
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.6",
+  "candidates": 50,
+  "users": 1000,
+  "invalid_outputs": 278,
+  "fallbacks_served": 278,
+  "invalid_isin_outside_candidates": 269,
+  "invalid_prompt_over_context": 9,
+  "seconds": 1620,
+  "predictions_sha256": "5a87a6ae637f923e530cedc92b7c41258903dc3f534e2393ca0ecf05b8ec215f",
+  "evaluator_ndcg_at_10": 0.03407473475782592
  }
 }
