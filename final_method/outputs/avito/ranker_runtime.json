@@ -41,9 +41,10 @@
  "failures_count": 278,
  "failure_kinds": {
   "isin_outside_candidate_set": 235,
+  "duplicate_isins": 28,
+  "not_exactly_ten_isins": 6,
   "prompt_exceeds_context": 9
  },
- "other": 34,
  "hardware": "NVIDIA GeForce RTX 3080 Ti",
  "ranker_seconds": 1620
 }

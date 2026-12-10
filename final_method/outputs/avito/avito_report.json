@@ -138,10 +138,14 @@
   "users": 1000,
   "invalid_outputs": 278,
   "fallbacks_served": 278,
-  "invalid_isin_outside_candidates": 269,
-  "invalid_prompt_over_context": 9,
   "seconds": 1620,
   "predictions_sha256": "5a87a6ae637f923e530cedc92b7c41258903dc3f534e2393ca0ecf05b8ec215f",
-  "evaluator_ndcg_at_10": 0.03407473475782592
+  "evaluator_ndcg_at_10": 0.03407473475782592,
+  "invalid_kinds": {
+   "isin_outside_candidate_set": 235,
+   "duplicate_isins": 28,
+   "not_exactly_ten_isins": 6,
+   "prompt_exceeds_context": 9
+  }
  }
 }

@@ -170,8 +170,8 @@ for t in [
     "The LLM is not the source of the gain: no reliable improvement or deterioration from the LLM features was detected on the "
     "development cutoffs, the FKN cohort or the AVITO set.",
     "Course LLM Ranker: run with the supplied ranker.py (Qwen3-1.7B, revision 70d244cc, bfloat16, greedy, no thinking) on an "
-    "NVIDIA RTX 3080 Ti, 1,620 s for 1,000 users. 278 of 1,000 outputs were invalid (269 named an ISIN outside the candidate "
-    "set, 9 prompts exceeded the 8,192-token context) and were served by the script's fallback, as the instructions require. "
+    "NVIDIA RTX 3080 Ti, 1,620 s for 1,000 users. 278 of 1,000 outputs were invalid (235 named an ISIN outside the candidate "
+    "set, 28 repeated an ISIN, 6 did not return ten ISINs, 9 prompts exceeded the 8,192-token context) and were served by the script's fallback, as the instructions require. "
     "A first attempt on an Apple M3 Pro (18 GB) did not finish: off CUDA the script loads the model in float32 and the process swapped.",
     "Small sample: 149 buyers among 1,000 users; one user moves the mean by up to 0.001. Only 15 buyers were in the 'uncertain' "
     "group of the FKN study.",
