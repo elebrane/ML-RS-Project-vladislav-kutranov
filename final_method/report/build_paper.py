@@ -159,7 +159,7 @@ P("<b>Failure case (official AVITO set).</b> Client 58EB1AA89CA9AD86BB28 bought 
   "for the bond). The model learned that corporate bonds are rarely re-bought and let that population pattern override this "
   "client's recency. The client's second purchase, the fund LU0995120242, was not among the candidates at all: a recall "
   "failure no ranker can fix. This is the largest loss to Latest Buy on the AVITO set. In the next two the client re-bought a stock that the reranker placed 11th and 2nd, behind own assets with more past purchases or a larger spend share: the model trusts portfolio weight and purchase counts more than the timing of the last buy.")
-P('<b>Limitations.</b>')
+P('Limitations', h2)
 for t in [
     "The LLM is not the source of the gain: no reliable improvement or deterioration from the LLM features was detected on the "
     "development cutoffs, the FKN cohort or the AVITO set.",
