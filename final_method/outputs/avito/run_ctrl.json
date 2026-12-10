@@ -1,0 +1,18 @@
+{
+ "method": "gbm_tfidf_control",
+ "tag": "ctrl",
+ "users": 1000,
+ "rows": 10000,
+ "candidates_per_user_min": 45,
+ "invalid_outputs": 0,
+ "fallbacks": 0,
+ "generation_seconds": 5.9,
+ "predictions_sha256": "6d09250a9c50fb288f0fb4b29c921f409840281bed43ed76d9c44ab9bfbcd4db",
+ "env": {
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "lightgbm": "4.7.0",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5"
+ }
+}

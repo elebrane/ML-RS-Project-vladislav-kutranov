@@ -1,0 +1,18 @@
+{
+ "method": "gbm_qwen_asset_encoder",
+ "tag": "final",
+ "users": 1000,
+ "rows": 10000,
+ "candidates_per_user_min": 45,
+ "invalid_outputs": 0,
+ "fallbacks": 0,
+ "generation_seconds": 6.8,
+ "predictions_sha256": "e184e5d7356e936c5de81284c17213a5d48d34936e4e479db97139a58e95ec2f",
+ "env": {
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "lightgbm": "4.7.0",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5"
+ }
+}

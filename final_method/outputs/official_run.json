@@ -1,0 +1,8 @@
+{
+ "method": "gbm_qwen_asset_encoder",
+ "generation_seconds": 7.7,
+ "rows": 5000,
+ "predictions_sha256": "8e7480a898d0d36241a0c856c74111deff52b307383f3ff193ea6b702ebbf9e8",
+ "invalid_outputs": 0,
+ "fallbacks": 0
+}

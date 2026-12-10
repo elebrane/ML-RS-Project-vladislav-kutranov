@@ -1,0 +1,18 @@
+{
+ "method": "gbm_no_text",
+ "tag": "none",
+ "users": 1000,
+ "rows": 10000,
+ "candidates_per_user_min": 45,
+ "invalid_outputs": 0,
+ "fallbacks": 0,
+ "generation_seconds": 5.9,
+ "predictions_sha256": "2893beabd4f9889f48114516a7efa201a7111898ecc75c5eb6662229bf96aa26",
+ "env": {
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "lightgbm": "4.7.0",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5"
+ }
+}
